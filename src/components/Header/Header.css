@@ -1,0 +1,38 @@
+.spit-yellow-bg {
+    margin-bottom: 6rem;
+    background: url(../..//assets/images/bg-header.png) left top no-repeat;
+    background-size: auto; /* or contain */
+    min-height: 10% !important; /* Add this */
+    height: 100% !important; /* Or this for fixed height */
+ }
+
+.graishBG {
+    background-color: #8080801f !important;
+}
+.btn-play {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(45deg, #007bff, #0056b3);
+  border-radius: 50%;
+  border: none;
+  position: relative;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-play:hover {
+  transform: scale(1.1);
+  background: linear-gradient(45deg, #0056b3, #004085);
+}
+
+.btn-play span {
+  position: absolute;
+  top: 50%;
+  left: 55%;
+  transform: translate(-50%, -50%);
+  width: 0;
+  height: 0;
+  border-top: 10px solid transparent;
+  border-bottom: 10px solid transparent;
+  border-left: 15px solid white;
+}
